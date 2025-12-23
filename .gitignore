@@ -14,6 +14,4 @@ venv/
 # Jupyter
 .ipynb_checkpoints/
 
-# procurement-intel artifacts (generated)
-procurement-intel/models/
-procurement-intel/data/transactions.csv
+
